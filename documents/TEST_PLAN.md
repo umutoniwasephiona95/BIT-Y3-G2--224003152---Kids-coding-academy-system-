@@ -65,13 +65,3 @@ Fill in the **Result** column with Pass or Fail, and save the screenshot named i
 |---|---|---|---|---|---|
 | T28 | Validation (browser) | Open **New student**. Click Save with all fields empty. | Red messages appear under each field immediately, and nothing is sent to the server. | | T28.png |
 | T29 | Responsive | Press F12 → device toolbar → width 375 px. Open the Courses page. | A **Menu** button replaces the menu links. The table scrolls sideways and nothing is cut off. | | T29.png |
-
-## Summary
-
-| Total | Passed | Failed |
-|---|---|---|
-| 29 | | |
-
-For any failed test, write what happened and how you fixed it:
-
-- T__: ______________________________
