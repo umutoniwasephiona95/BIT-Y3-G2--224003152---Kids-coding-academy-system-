@@ -120,4 +120,30 @@ The full test plan with 10 cases (happy and failure paths)
 
 ## HAPPY PATH : "Register new student" 
 <img width="1840" height="876" alt="Adds new student" src="https://github.com/user-attachments/assets/d60be85d-981a-44b7-b363-72542c7079a2" />
+## HAPPY PATH : "Login sucessfull"
+<img width="1541" height="878" alt="Admin login" src="https://github.com/user-attachments/assets/fa39a9de-2cce-4493-aad9-1aad59ba0d2e" />
+
+## HAPPY PATH : "Creating new account"
+<img width="1874" height="883" alt="Creating account" src="https://github.com/user-attachments/assets/25966017-ee88-4097-8491-b202e1861d18" />
+
+## HAPPY PATH : "creating a new course sucessfull"
+<img width="1871" height="882" alt="Creating new course" src="https://github.com/user-attachments/assets/c2a2423d-b7b0-4a60-9370-ccb4b73a284f" />
+
+## HAPPY PATH :"Creating new user"
+<img width="1868" height="880" alt="creating new user" src="https://github.com/user-attachments/assets/7bcc5184-ed1c-4efd-9803-7003d60ebb53" />
+## HAPPY PATH: "Enroll new student successful"
+<img width="1855" height="880" alt="Enroll new student successful" src="https://github.com/user-attachments/assets/68752761-5de1-4931-883b-bf94d1dbc6ba" />
+## FAILURE PATH: "student already enrolled"
+<img width="1864" height="887" alt="student already enrolled" src="https://github.com/user-attachments/assets/3abfab14-62e5-4034-af5b-91d29051ddb4" />
+## FAILURE PATH: "Invalid age Checking the condition"  
+<img width="1867" height="888" alt="Invalid age" src="https://github.com/user-attachments/assets/1692112b-78de-4a15-9edf-905661bc775e" />
+## HAPPY PATH : "Admin allowed to edit and deleting courses "
+<img width="825" height="430" alt="Admin allowed to deleting courses" src="https://github.com/user-attachments/assets/38fc379d-1a18-4e00-9bc2-8b673a8aab39" />
+
+##  HAPPY PATH :"Admin can update progress for students"
+<img width="651" height="399" alt="Screenshot 2026-12-09 191234" src="https://github.com/user-attachments/assets/ff36ec71-9da4-40f0-8084-79eee0201f30" />
+
+ 
+
+
 
