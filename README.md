@@ -1,16 +1,18 @@
-# Online Kids Coding Academy System
+ Online Kids Coding Academy System
 
-**Student:** <YOUR NAME> (<REGNO>) · **Course:** Web Programming, BIT Year 3, Group 1
+Student: <UMUTONIWASE FIONA> (<224003152>) 
+Course: Web Programming, BIT Year 3, Group 2
 
 Kids enrol in coding courses and instructors track their progress.
 Built with **vanilla PHP 8 (MVC), MySQL (PDO + prepared statements), HTML5, CSS3 and JavaScript (Fetch)**. No frameworks.
 
-## 1. What the system does
+ 1. What the system does
 - **Users:** staff register and log in (passwords hashed). Roles: `admin` and `instructor`. Admins manage users.
 - **Courses:** create, view, edit and delete. An instructor can change only their own courses. Admins can change all.
 - **Course content:** every course has an 8-lesson plan. Each lesson page has notes, example code, practice tasks, a quick-check question and a link to read more.
-- **Students:** create, view, edit and delete (delete is admin-only). Children are records managed by staff. They do not log in, and the table stores a parent phone number.
-- **Enrolments:** any staff member can enrol a student in any course. The system blocks duplicates and checks the child's age against the course age group. Only the course's instructor or an admin can update progress or remove an enrolment. Others see "View only".
+  
+ **Students:** create, view, edit and delete (delete is admin-only). Children are records managed by staff. They do not log in, and the table stores a parent phone number.
+ **Enrolments:** any staff member can enrol a student in any course. The system blocks duplicates and checks the child's age against the course age group. Only the course's instructor or an admin can update progress or remove an enrolment. Others see "View only".
 - **Progress tracking:** a 0–100% slider per enrolment. The course and student pages show "Now studying: Lesson N of 8".
 - **Async (Fetch / JSON API):** live search on courses, students and enrolments, and the progress slider saves without reloading the page.
 
@@ -102,15 +104,9 @@ Error codes: 400 invalid input, 401 not logged in, 403 forbidden or bad CSRF, 40
 | Information leaks | Errors show a generic message with a reference number; details are logged privately |
 | Clickjacking / injection | `X-Frame-Options`, `Content-Security-Policy` headers |
 
-## 8. Testing and evidence
-The full test plan with 22 cases (happy and failure paths) is in [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md). Screenshots are stored in `docs/screenshots/`.
 
-| Result | Count |
-|---|---|
-| Passed | <fill in> |
-| Failed | <fill in> |
 
-## 9. Known limitations
+## 8. Known limitations
 - Children do not have their own logins; staff enrol them.
 - No password reset and no login rate limiting.
 - Lists show at most 200 rows (no pagination).
@@ -118,3 +114,10 @@ The full test plan with 22 cases (happy and failure paths) is in [`docs/TEST_PLA
 
 ## 10. Demo (2–3 minutes)
 Log in as an instructor → open a course and a lesson → add a student → enrol the student (show the age check) → use live search → move the progress slider → show a blocked action (View only or a 403) → show `schema.sql` and the test plan.
+
+## 8. Testing and evidence
+The full test plan with 10 cases (happy and failure paths) 
+
+## HAPPY PATH : "Register new student" 
+<img width="1840" height="876" alt="Adds new student" src="https://github.com/user-attachments/assets/d60be85d-981a-44b7-b363-72542c7079a2" />
+
